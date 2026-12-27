@@ -11,6 +11,15 @@
 #   code:    list of repositories released with it (optional)
 #   blurb:   one or two sentences shown last
 
+- date: "2026-12-23"
+  title: "Better ETW Manifests: Why did Microsoft-Windows-WinML appear to have zero events?"
+  venue: Origin
+  article: https://originhq.com/research/better-etw-manifests
+  pdf: articles/2026-12_origin_better-etw-manifests.pdf
+  code:
+    - https://github.com/jdu2600/Windows10EtwEvents
+  blurb: A missing MUI file hid every Microsoft-Windows-WinML ETW event. Fixing it exposed TDH API quirks, mc.exe id bugs, and a better way to recover ETW manifests.
+
 - date: "2026-11-09"
   title: "Introducing etw-rs: an ETW parsing library built for flexibility and performance"
   venue: Origin
