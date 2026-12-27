@@ -28,7 +28,7 @@ def render():
         src = src.split("---", 2)[2].lstrip("\n")  # drop Jekyll front matter
     data = {p.stem: yaml.safe_load(p.read_text(encoding="utf-8"))
             for p in (ROOT / "_data").glob("*.yml")}
-    return liquid.Environment().from_string(src).render(site={"data": data})
+    return liquid.Environment().parse(src).render({"site": {"data": data}})
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
